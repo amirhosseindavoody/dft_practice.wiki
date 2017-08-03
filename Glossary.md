@@ -7,7 +7,7 @@
 - similarly, no **basis-set superposition error** (BSSE),
 - PW basis set depends on **KE cutoff**, and thus on grid spacing. This makes **varying the simulation cell size or shape tricky** for example in **NpT MD**, **geometry optimisation of crystals**.
 - **Pseudopotential approximation** almost always necessary, because the all-electron wavefunction oscillates rapidly close to the nucleus. The nasty effects of pseudopotentials can be mitigated with **PAW**. 
-- usually costs **O(N^3)** with the number of atoms.
+- usually costs **$O(N^3)$** with the number of atoms.
 - cost of using hybrid functionals comparatively high.
 - (some) notable examples: **CASTEP**, **Quantum espresso**, **VASP**, **CPMD**, **ABINIT**.
 
