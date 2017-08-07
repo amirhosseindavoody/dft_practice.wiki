@@ -5,6 +5,8 @@
 * set ```rprim``` to indicate the primitive lattice vector in cartesian coordinates set by ```acell```.
 * set ```xred``` to indicate the basis atoms in the reduced coordinate in terms of the lattice primitive vectors set by ```rprim```.
 
+## What pseudopotential I should use?
+
 ### Check for conversions
 1. check for ```ecut``` conversion by sweeping over different values.
 2. check for correct lattice structure by using ```ionmov``` and ```optcell``` commands to relax the forces and minimize ```etotal```.
